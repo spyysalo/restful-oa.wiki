@@ -51,3 +51,4 @@ Links to formats, annotation tools etc.
 * http://semantic-web-journal.net/content/olia-ontologies-linguistic-annotation
 * http://smtp.markus-lanthaler.com/research/on-using-json-ld-to-create-evolvable-restful-services.pdf
 * http://docs.annotatorjs.org/en/latest/storage.html
+* http://bitworking.org/projects/atom/rfc5023.html
